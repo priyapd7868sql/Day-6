@@ -1,0 +1,37 @@
+Test Case Table
+TC ID            	Requirement ID	          Test Scenario	                Test Steps	            Test Data                   Expected Result
+TC_01	                BR 1.1	      Search product by age category	1. Open toys.com                                         Products suitable for age
+                                                                     2. Enter age 
+                                                                     3. Click Search	               Age = 5	
+                                                                    
+TC_02	                BR 1.2	       Search with empty search field	1. Open toys.com
+                                                                    2. Leave search field empty      	Blank                  	Error message “Search field is empty” is displayed
+                                                                    3. Click Search
+
+TC_03	                BR 1.3	           View product description	  1. Search for a product
+                                                                    2. Click on any product	           Product name	               Product description page is displayed
+TC_04                	BR 1.5	     Add product from product        
+                                     description page               1. Open product description page
+                                                                    2. Click “Add to Cart”	            1 product                	Product is added to cart successfully
+TC_05                	BR 1.4	     View cart with added products	   1. Add product to cart
+                                                                     2. Click on Cart icon                 	—	                     Cart page shows added product(s)
+TC_06               	BR 1.6        	View cart without products	     1. Open toys.com
+                                                                      2. Click Cart icon without
+                                                                        adding any product	—             	—                         	Message “Shopping cart is empty” is displayed
+TC_07               	BR 1.7	         Increment product quantity in cart	1. Add product to cart
+                                                                          2. Go to Cart page               -                         Product quantity increases
+
+                                                                          Click “+” button	               +1
+
+TC_08                	BR 1.7	      Decrement product quantity in cart   	1. Go to Cart page
+                                                                          2. Click “–” button	Qty            –1	                        Product quantity decreases
+RTM:
+equirement ID	              Requirement Description             	Test Case ID(s)	                             Status
+BR 1.1	                  Search product based on age category	      TC_01                                  	Covered
+BR 1.2	                   Empty search displays error message	      TC_02	                                  Covered
+BR 1.3                  	View product description details	          TC_03                                 	Covered
+BR 1.4	                  View added products in cart	                TC_05                                 	Covered
+BR 1.5                  	Add product from description page          	TC_04                                 	Covered
+BR 1.6	                  Display empty cart message	                TC_06                                 	Covered
+BR 1.7	                  Increment / decrement quantity in cart	    TC_07, TC_08                           	Covered
+BR 1.8	                  Filter toys by age and/or type	            TC_09, TC_10                          	Covered
